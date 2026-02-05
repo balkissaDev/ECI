@@ -1,0 +1,40 @@
+.programs {
+    padding: 80px 20px;
+    text-align: center;
+  }
+
+  .programs h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+  }
+
+  .program-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .program-card {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .programs h2 {
+      font-size: 2rem;
+    }
+
+    .program-list {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .program-card {
+      width: 90%;
+    }
+  }
